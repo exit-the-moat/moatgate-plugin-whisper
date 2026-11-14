@@ -1,0 +1,41 @@
+# Drawbridge plugin manifest (schema 1): runtime part (plan section 3) + distribution part (section 3b).
+schema: 1
+id: whisper
+version: 1.0.0
+display_name: "Whisper large-v3 (faster-whisper, CPU)"
+summary: "Speech to text on the host CPU; no card"
+modality: stt
+api: [POST /v1/audio/transcriptions]
+model_names: [whisper-large-v3, whisper-1]   # whisper-1: the name OpenAI clients (Open WebUI) send by default
+runtime:
+  tt_metal: none
+  entry: [python, -u, -m, adapter.server]
+  fake_entry: [python, -m, adapter.server, --fake]
+  close_marker: "whisper: closed|DRAWBRIDGE_CLOSED"
+topologies:
+  - name: cpu
+    cards: 0
+    host_ram_gb: unmeasured
+    cpu_threads: unmeasured        # phase 0 measures Whisper next to the 27B and Drama 3, pinned and unpinned
+    max_concurrency: 1
+    queue_depth: 8
+    reset_after_stop: never
+    env: {WHISPER_MODEL: large-v3, WHISPER_COMPUTE_TYPE: int8}
+models:
+  # TODO: pin the revision before the first release.
+  - {repo: Systran/faster-whisper-large-v3, revision: main, size_gb: unmeasured, licence: MIT}
+licence:
+  spdx: MIT
+  summary: "Whisper (OpenAI) and the faster-whisper conversion are MIT."
+  restrictions: []
+fake: true
+requires:
+  plugin_api: 1
+  drawbridge: ">=0.1, <0.5"
+  runtime: none
+build:
+  kind: none
+permissions:
+  network_at_runtime: false
+  host_ram_gb: unmeasured
+  writes: []

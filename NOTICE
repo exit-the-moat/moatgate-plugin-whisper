@@ -1,0 +1,5 @@
+Drawbridge plugin: Whisper (faster-whisper, CPU)
+Copyright 2026 Exit the Moat
+
+Uses faster-whisper (MIT, SYSTRAN) and the Whisper weights (MIT, OpenAI) when installed;
+they are not part of this repository.
