@@ -1,5 +1,6 @@
-# Model licence (summary, not legal advice)
+# Model licences (summary, not legal advice)
 
 | Weights | Licence |
 |---|---|
-| `Systran/faster-whisper-large-v3` | MIT (conversion of OpenAI Whisper large-v3, MIT) |
+| `Systran/faster-whisper-large-v3` | MIT (CTranslate2 conversion of OpenAI Whisper large-v3, MIT) |
+| `Systran/faster-whisper-base` | MIT (CTranslate2 conversion of OpenAI Whisper base, MIT) |
