@@ -4,8 +4,8 @@ import httpx
 
 
 def test_manifest_valid():
-    from drawbridge.plugins.manifest import load_manifest
-    m = load_manifest(Path(__file__).resolve().parents[2] / "drawbridge.yaml")
+    from moatgate.plugins.manifest import load_manifest
+    m = load_manifest(Path(__file__).resolve().parents[2] / "moatgate.yaml")
     assert m.id == "whisper" and m.topologies[0].cards == 0
 
 

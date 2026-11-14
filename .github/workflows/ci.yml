@@ -7,10 +7,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          repository: exit-the-moat/drawbridge
-          path: _drawbridge
+          repository: exit-the-moat/moatgate
+          path: _moatgate
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install ./_drawbridge pytest
+      - run: pip install ./_moatgate pytest
       - run: pytest -q tests/fake

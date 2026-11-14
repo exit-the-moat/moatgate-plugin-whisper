@@ -1,4 +1,4 @@
-"""Start the plugin's fake runner as Drawbridge would (no cards) and stop it with the graceful-stop request."""
+"""Start the plugin's fake runner as Moatgate would (no cards) and stop it with the graceful-stop request."""
 
 import os
 import socket
@@ -24,11 +24,11 @@ def _port() -> int:
 @pytest.fixture
 def runner(tmp_path):
     port = _port()
-    env = {**os.environ, "DRAWBRIDGE_SOCKET": f"tcp:127.0.0.1:{port}", "DRAWBRIDGE_FAKE": "1",
-           "DRAWBRIDGE_FAKE_SPEED": "0.01", "DRAWBRIDGE_CACHE_DIR": str(tmp_path / "cache"),
+    env = {**os.environ, "MOATGATE_SOCKET": f"tcp:127.0.0.1:{port}", "MOATGATE_FAKE": "1",
+           "MOATGATE_FAKE_SPEED": "0.01", "MOATGATE_CACHE_DIR": str(tmp_path / "cache"),
            "PYTHONPATH": str(ROOT) + os.pathsep + os.environ.get("PYTHONPATH", "")}
     import yaml
-    m = yaml.safe_load((ROOT / "drawbridge.yaml").read_text())
+    m = yaml.safe_load((ROOT / "moatgate.yaml").read_text())
     entry = [sys.executable if x in ("python", "python3") else x for x in m["runtime"]["fake_entry"]]
     p = subprocess.Popen(entry, cwd=ROOT, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     base = f"http://127.0.0.1:{port}"

@@ -1,7 +1,7 @@
-"""Whisper runner: faster-whisper in-process on the CPU behind the Drawbridge runner contract.
+"""Whisper runner: faster-whisper in-process on the CPU behind the Moatgate runner contract.
 
-`python -m adapter.server` loads faster-whisper from the downloaded snapshot (DRAWBRIDGE_MODELS_DIR) and transcribes
-for real. `--fake` (Drawbridge fake mode) uses faster-whisper too if it is installed and the model is present (the
+`python -m adapter.server` loads faster-whisper from the downloaded snapshot (MOATGATE_MODELS_DIR) and transcribes
+for real. `--fake` (Moatgate fake mode) uses faster-whisper too if it is installed and the model is present (the
 plan: "Whisper runs for real on CPU" in fake mode); otherwise it returns a fake transcript naming the upload size.
 
 Untested with real faster-whisper in this skeleton: the dependency and the model download (~3 GB) are not part of the
@@ -14,8 +14,8 @@ import tempfile
 import threading
 from pathlib import Path
 
-from drawbridge_runner import Runner
-from drawbridge_runner.fakes import fake_load
+from moatgate_runner import Runner
+from moatgate_runner.fakes import fake_load
 from fastapi import File, Form, UploadFile
 from fastapi.responses import JSONResponse, PlainTextResponse
 
@@ -45,7 +45,7 @@ def render(segments: list, text: str, fmt: str, language: str, duration: float):
 
 
 def find_model_dir() -> Path | None:
-    root = Path(os.environ.get("DRAWBRIDGE_MODELS_DIR", "/data/models/hf"))
+    root = Path(os.environ.get("MOATGATE_MODELS_DIR", "/data/models/hf"))
     for d in sorted(root.glob("Systran/faster-whisper-*@*")):
         if (d / "model.bin").is_file():
             return d
@@ -73,7 +73,7 @@ def main() -> None:
         d = find_model_dir()
         if d is None:
             if not a.fake:
-                raise RuntimeError("no faster-whisper model in DRAWBRIDGE_MODELS_DIR; download it first")
+                raise RuntimeError("no faster-whisper model in MOATGATE_MODELS_DIR; download it first")
             rr.log("no model downloaded: fake transcripts")
             fake_load(rr, open_s=0.2, load_s=0.5, warm_s=0.3, cache_s=0)
             return

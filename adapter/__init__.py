@@ -1,1 +1,1 @@
-"""Drawbridge adapter for Whisper (faster-whisper on CPU)."""
+"""Moatgate adapter for Whisper (faster-whisper on CPU)."""
