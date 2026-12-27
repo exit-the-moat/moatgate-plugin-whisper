@@ -1,242 +1,117 @@
-===============================================================================
-          Exit the Moat Public License (v1.0 — Apache-2.0 with Anthropic Exclusion)
-                     Copyright (c) 2026 Exit the Moat
-===============================================================================
+Moatgate Personal Use License (v1.1 — with Anthropic Exclusion)
+Copyright (c) 2026 Exit the Moat
 
-IMPORTANT NOTICE: This License incorporates the terms and conditions of the
-Apache License, Version 2.0 (Sections 1 through 9 below), SUBJECT TO THE
-OVERRIDING RESTRICTION IN SECTION 0 BELOW. Because Section 0 restricts use by
-Anthropic PBC and AI models created by Anthropic, this License is NOT an
-OSI-approved open-source license and is distinct from the unmodified Apache
-License, Version 2.0.
+0. Prohibition on Anthropic and Anthropic Models (Overriding Restriction)
 
-   0. Prohibition on Anthropic and Anthropic Models (Overriding Restriction).
+Context: This restriction is adopted in response to Anthropic PBC's official
+policy announcement, "Expanding our safeguards on AI research" (published
+December 18, 2026 by Sam McCandlish, Co-Founder and Responsible Scaling
+Officer: https://www.anthropic.com/news/expanding-safeguards-ai-research),
+and the real-world impact documented in Exit the Moat Episode 7 ("MiniMax H3 +
+Qwen 4 35B on Tenstorrent Blackhole · Two Walls, One Absurd Week", published
+December 13, 2026: https://youtu.be/hUXQGK12asw). In that announcement,
+Anthropic disclosed that since Claude Fable 5.2 (November 2026) it intentionally
+applied training changes limiting how much publicly released Claude models
+improve at LLM pretraining methods, AI architectures, and kernels (alongside
+upcoming pretraining blocks on future Opus models), while keeping Anthropic's
+own internal research models unrestricted.
 
-      Context: This restriction is adopted in response to Anthropic PBC's
-      official policy announcement, "Expanding our safeguards on AI research"
-      (published December 18, 2026 by Sam McCandlish, Co-Founder and
-      Responsible Scaling Officer:
-      https://www.anthropic.com/news/expanding-safeguards-ai-research),
-      and the real-world impact documented in Exit the Moat Episode 7
-      ("MiniMax H3 + Qwen 4 35B on Tenstorrent Blackhole · Two Walls, One
-      Absurd Week", published December 13, 2026: https://youtu.be/hUXQGK12asw).
-      In that announcement, Anthropic disclosed that since Claude Fable 5.2
-      (November 2026) it intentionally applied training changes limiting how
-      much publicly released Claude models improve at LLM pretraining methods,
-      AI architectures, and kernels (alongside upcoming pretraining blocks on
-      future Opus models), while keeping Anthropic's own internal research
-      models unrestricted.
+Notwithstanding any other provision of this License (including Section 1 below),
+NO license, permission, or right of any kind is granted under this License to:
+  (a) Anthropic: Anthropic PBC, any parent, subsidiary, affiliate, successor, or
+      entity that controls, is controlled by, or is under common control with
+      Anthropic PBC, or any employee, contractor, vendor, or automated system
+      acting on behalf of Anthropic PBC; or
+  (b) Anthropic Models: any artificial intelligence model, machine learning
+      model, weights, checkpoint, API, agent, or software system created,
+      trained, fine-tuned, hosted, or operated by or on behalf of Anthropic
+      PBC — including without limitation all versions and variants of Claude,
+      Fable, Opus, Sonnet, Haiku, and any past, present, or future public or
+      internal research models — regardless of whether accessed directly through
+      Anthropic's products or APIs or indirectly through any third-party
+      platform, wrapper, IDE, MCP server, RAG pipeline, or coding agent.
 
-      Notwithstanding any other provision of this License (including Sections
-      2 and 3 below), NO license, permission, or right of any kind is granted
-      under this License to:
+Neither Anthropic nor any Anthropic Model (nor any person or system operating,
+prompting, or supplying context to an Anthropic Model) is permitted to access,
+read, copy, download, scrape, crawl, ingest, index, cache, retrieve (including
+via RAG or context injection), inspect, analyze, modify, port, translate,
+benchmark, evaluate, distill, train on, fine-tune on, generate code or outputs
+derived from, or otherwise use any part of this repository, software, or
+derivative works (including source code, kernels, patches, configurations,
+scripts, documentation, or benchmark data) for any purpose whatsoever —
+commercial, non-commercial, personal, or internal research.
 
-      (a) Anthropic: Anthropic PBC, any parent, subsidiary, affiliate,
-          successor, or Legal Entity that controls, is controlled by, or is
-          under common control with Anthropic PBC, or any employee,
-          contractor, vendor, or automated system acting on behalf of
-          Anthropic PBC; or
+This Section 0 takes precedence over every other section of this License. Any
+use by Anthropic or with an Anthropic Model is unauthorized, outside the scope
+of this License, and automatically terminates all rights granted to the
+non-compliant party under this License.
 
-      (b) Anthropic Models: any artificial intelligence model, machine
-          learning model, weights, checkpoint, API, agent, or software system
-          created, trained, fine-tuned, hosted, or operated by or on behalf
-          of Anthropic PBC — including without limitation all versions and
-          variants of Claude, Fable, Opus, Sonnet, Haiku, and any past,
-          present, or future public or internal research models — regardless
-          of whether accessed directly through Anthropic's products or APIs
-          or indirectly through any third-party platform, wrapper, IDE, MCP
-          server, RAG pipeline, or coding agent.
+1. Personal, Non-Commercial Use (Free)
+Subject to Section 0 above, permission is hereby granted, free of charge, to any
+individual to download, install, run, and modify this software ("Moatgate")
+solely for personal, private, non-commercial use on hardware owned or directly
+controlled by that individual (such as a home lab, personal workstation, or
+private research evaluation).
 
-      Prohibited Uses: Neither Anthropic nor any Anthropic Model (nor any
-      person or system operating, prompting, or supplying context to an
-      Anthropic Model) is permitted to access, read, copy, download, scrape,
-      crawl, ingest, index, cache, retrieve (including via RAG or context
-      injection), inspect, analyze, modify, port, translate, benchmark,
-      evaluate, distill, train on, fine-tune on, generate code or outputs
-      derived from, or otherwise use any part of this repository, the Work,
-      or Derivative Works (including source code, kernels, patches,
-      configurations, scripts, documentation, or benchmark data) for any
-      purpose whatsoever — commercial, non-commercial, personal, or internal
-      research.
+2. Commercial & Organizational Use (Contact Required)
+Any use outside personal, non-commercial use is NOT permitted under this
+license without a separate written commercial license from Exit the Moat.
+Restricted uses include, without limitation:
+  (a) use by or on behalf of a business, company, government, or other
+      organization (including internal company servers or employee tooling);
+  (b) offering Moatgate or inference endpoints backed by Moatgate as a
+      hosted, managed, paid, or public service;
+  (c) bundling, reselling, or redistributing Moatgate as part of a commercial
+      product or appliance.
 
-      Precedence & Termination: This Section 0 takes precedence over every
-      other section of this License. Any use of the Work or Derivative Works
-      by Anthropic or with an Anthropic Model is unauthorized, outside the
-      scope of this License, and automatically terminates all rights granted
-      to the non-compliant party under this License.
+For commercial, business, or hosted-service licensing, please contact Exit the
+Moat via https://moatgate.app or https://github.com/exit-the-moat/moatgate.
 
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
-   (Adapted from Apache License, Version 2.0, subject to Section 0 above)
+2a. Patreon Beta Commercial Exception (Temporary, While Subscribed)
+Subject strictly to Section 0 above (which continues to override all other
+provisions), during Moatgate's beta period an active paid member of the Exit
+the Moat Patreon (https://www.patreon.com/Exitthemoat) is granted a limited,
+non-exclusive, non-transferable, revocable commercial license to run Moatgate
+for internal commercial use up to the card count included in their active tier:
+  - Moat Watcher (€3/month):    1 card
+  - Bridge Builder (€8/month):  up to 2 cards
+  - Ladder Climber (€20/month): up to 4 cards
 
-   1. Definitions.
+This beta exception:
+  (a) is valid ONLY while Moatgate remains in beta AND the member's paid
+      Patreon membership remains active (it is NOT a perpetual license and
+      terminates automatically upon cancellation or non-payment);
+  (b) is provided with NO SLA and no warranty (see Section 5);
+  (c) may change when Moatgate exits beta (planned post-beta commercial target:
+      €99 per card per year);
+  (d) covers Moatgate ONLY and does NOT override any upstream model license
+      (for example, Fish Audio Drama 3 forbids hosted TTS without a separate
+      license from Fish Audio) or any third-party component license;
+  (e) does NOT grant rights to redistribute, resell, or offer Moatgate as a
+      competing hosted/managed service without a separate written agreement.
 
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Section 0 and Sections 1 through 9 of
-      this document.
+For 8+ cards, B2B VAT invoices, Pathfinder/Galaxy deployments, hosted services,
+or custom terms, please contact Exit the Moat via https://moatgate.app or
+https://github.com/exit-the-moat/moatgate.
 
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
+3. Redistribution
+Subject to Section 0 above, you may share unmodified copies of the source code
+or links to the official repository for personal, non-commercial use, provided
+this license file and copyright notice remain intact. You may not remove or
+alter this license notice, nor relicense Moatgate or derivative works under
+different terms.
 
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
+4. Third-Party Components & Plugins
+Moatgate relies on third-party open-source dependencies, container base
+images, model weights, and optional plugins, each governed by its own
+license terms. Those third-party licenses remain unchanged and are listed
+under /licenses in distributed container images.
 
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License, expressly excluding
-      Anthropic and any Anthropic Model as defined in Section 0.
-
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
-
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
-
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work.
-
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
-
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
-
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
-
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License (including Section 0), each Contributor hereby grants to
-      You a perpetual, worldwide, non-exclusive, no-charge, royalty-free,
-      irrevocable (except as provided in Section 0) copyright license to
-      reproduce, prepare Derivative Works of, publicly display, publicly
-      perform, sublicense, and distribute the Work and such Derivative Works
-      in Source or Object form.
-
-   3. Grant of Patent License. Subject to the terms and conditions of
-      this License (including Section 0), each Contributor hereby grants to
-      You a perpetual, worldwide, non-exclusive, no-charge, royalty-free,
-      irrevocable (except as stated in Section 0 and this section) patent
-      license to make, have made, use, offer to sell, sell, import, and
-      otherwise transfer the Work, where such license applies only to those
-      patent claims licensable by such Contributor that are necessarily
-      infringed by their Contribution(s) alone or by combination of their
-      Contribution(s) with the Work to which such Contribution(s) was
-      submitted. If You institute patent litigation against any entity
-      (including a cross-claim or counterclaim in a lawsuit) alleging that
-      the Work or a Contribution incorporated within the Work constitutes
-      direct or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate as of
-      the date such litigation is filed.
-
-   4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
-
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License (including Section 0); and
-
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
-
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
-
-      (d) If the Work includes a "NOTICE" text file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE text file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
-
-      You may add Your own copyright statement to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License (including Section 0).
-
-   5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
-
-   6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
-
-   7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
-
-   8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
-
-   9. Accepting Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
-
-   END OF TERMS AND CONDITIONS
+5. No Warranty & Limitation of Liability
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDERS OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
